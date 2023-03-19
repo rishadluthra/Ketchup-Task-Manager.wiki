@@ -1,4 +1,4 @@
-*Sprint 1 Release
+# Sprint 1 Release
 
 October 21, 2022
 
