@@ -18,8 +18,3 @@ This release includes the following functionality and updates
 * Synchronizing the API client with the GUI 
 
 We faced significant issues in getting the installers to work properly with our multi-project build. Thus we were unable to complete them in time for this sprint, but this issue should be resolved for Sprint 4.
-
-But as a proof of concept, here are the bat files (they don't work):
-[app](uploads/51fae9043f68b7f15dbcb8f0e6dca590/app)
-
-[app.bat](uploads/cb0a0d31ce1a7bd6f72db2d36c707fd0/app.bat)
