@@ -19,7 +19,7 @@
 - [Version 0.3](Version-0.3) - Sprint 3 Release
 - [Version 0.4](Version-0.4) - Sprint 4 Release
 
-To use our app, download the zip file at this [link](https://drive.google.com/file/d/1QDFLKV_hUrBsnP0GeEofikJtG5tdXbN5/view?usp=sharing). Extract the file, then go to the "bin" folder and
+To use our app, download the zip file at this [link](https://drive.google.com/file/d/1kiEXR1PBRy3uEH5xd0b-wQnQLTSuY2Ww/view). Extract the file, then go to the "bin" folder and
 
 - On Windows, run the "app.bat" script file
 - On Mac/Linux, run the "app" executable file
