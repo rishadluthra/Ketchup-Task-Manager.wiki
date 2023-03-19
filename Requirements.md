@@ -1,4 +1,4 @@
-To gather our list of potential features we came up with two different personas (found [here](Personas)), and interviewed three real people corresponding to our personas. The notes from those interviews can be found [here](Interviews).
+To gather our list of potential features we came up with two different [personas](Personas), and [interviewed](Interviews) three real people corresponding to our personas.
 
 
 
