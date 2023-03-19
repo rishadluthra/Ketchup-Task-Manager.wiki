@@ -1,4 +1,4 @@
-**Ketchup:** a revolutionary desktop to-do app!
+**Ketchup:** a revolutionary desktop task manager app!
 
 ![Image 2022-12-02 at 3 15 PM](https://user-images.githubusercontent.com/65348803/226212602-ee58d5cf-09b2-4a22-9306-25d7f611cd57.JPG)
 
