@@ -1,3 +1,5 @@
+*Sprint 1 Release
+
 October 21, 2022
 
 This is an initial release of our application that focused on building our core TODO features, and these features can be interacted with through the command line.
