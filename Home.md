@@ -7,7 +7,7 @@
 # Project Details
 
 1. [Requirements](Requirements)
-2. [Analysis and Design](https://git.uwaterloo.ca/a23dhing/cs346-project/-/wikis/Analysis-&-Design)
+2. [Analysis and Design](Analysis_&_Design)
 3. [Implementation](https://git.uwaterloo.ca/a23dhing/cs346-project/-/wikis/Implementation)
 4. [Testing](https://git.uwaterloo.ca/a23dhing/cs346-project/-/wikis/Testing)
 5. [Tutorial](App%20Tutorial)
