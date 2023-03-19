@@ -1,10 +1,8 @@
 **Ketchup:** a revolutionary desktop to-do app!
 
-![Image_2022-12-02_at_3.15_PM](uploads/7a00179cdcf078d69e5ae3138dbbca9b/Image_2022-12-02_at_3.15_PM.JPG)
+![Image 2022-12-02 at 3 15 PM](https://user-images.githubusercontent.com/65348803/226212602-ee58d5cf-09b2-4a22-9306-25d7f611cd57.JPG)
 
-**Team:** Arshvir Chaudhary, Aryaman Dhingra, Rishad Luthra, Ryan Bae
-
-We typically meet on Mondays and Wednesdays after class. View our [meeting minutes](Meeting%20Minutes)
+**Team:** Rishad Luthra, Arshvir Chaudhary, Aryaman Dhingra, Ryan Bae
 
 # Project Details
 
