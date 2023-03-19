@@ -25,7 +25,3 @@ To use our app, download the zip file at this [link](https://drive.google.com/fi
 - On Mac/Linux, run the "app" executable file
 
 Note: a service must be running (in the service dir) for the app to function as expected.
-
-# Timeline
-
-* View our [Gantt Chart](Gantt%20Chart)
