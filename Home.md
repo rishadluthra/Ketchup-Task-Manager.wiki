@@ -8,8 +8,8 @@
 
 1. [Requirements](Requirements)
 2. [Analysis and Design](https://github.com/rishadluthra/Ketchup-Task-Manager/wiki/Analysis-&-Design#architecture-and-design)
-3. [Implementation](https://git.uwaterloo.ca/a23dhing/cs346-project/-/wikis/Implementation)
-4. [Testing](https://git.uwaterloo.ca/a23dhing/cs346-project/-/wikis/Testing)
+3. [Implementation](Implementation)
+4. [Testing](Testing)
 5. [Tutorial](App%20Tutorial)
 
 # Releases
