@@ -1,7 +1,5 @@
 Welcome to the Ketchup App tutorial. Although our app was built with ease-of-use in mind, feel free to reference this tutorial if you're ever stuck and need help!
 
-[Watch our tutorial and walkthrough video!](https://youtu.be/buxuyIcfOjQ)
-
 1. **All Tasks/ Home Page**
 
 ![Ketchup_Landing_Page_Tutorial](https://user-images.githubusercontent.com/65348803/226212788-3b4ab824-624f-45eb-ba00-7d1b95cce2ec.jpg)
